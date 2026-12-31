@@ -3,7 +3,7 @@
 Images for the Nexus pages of my Mount & Blade II: Bannerlord mods, one folder per mod.
 
 - Logo: `NexusDescriptionLogo.png` or `.gif`
-- Everything else: `NexusDescription` + what the picture shows, for example `NexusDescriptionStaminaBars.gif`
+- Everything else: `NexusDescription` + what the picture shows, for example `NexusDescriptionAnvil.gif`
 
 Address of an image: `https://tadastalalas.github.io/NexusImages/<mod folder>/<file name>`
 
